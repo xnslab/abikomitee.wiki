@@ -1,1 +1,1 @@
-Welcome to the abikomitee wiki!
+# [Erste Anmeldung](https://github.com/xnslab/abikomitee/wiki/Anmelden#erste-anmeldung)
